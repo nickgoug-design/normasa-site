@@ -1,0 +1,19 @@
+{
+  // Cloudflare Workers με static assets (όχι GitHub Pages). Deploy: Workers & Pages → Import a repository.
+  "name": "norma",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  // Η φόρμα ανοίγει το email του επισκέπτη (mailto) — δεν χρειάζεται email service.
+  "vars": {
+    "SITE_NAME": "NORMA Α.Ε.",
+    "LANGS": "el,en",
+    "DEFAULT_LANG": "el"
+  }
+}

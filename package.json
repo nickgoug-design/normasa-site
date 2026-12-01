@@ -1,0 +1,10 @@
+{
+  "name": "norma-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node _build/build.mjs",
+    "build:final": "SITE_URL=https://www.normasa.gr DEMO=0 node _build/build.mjs",
+    "dev": "node _build/dev-server.mjs"
+  }
+}
