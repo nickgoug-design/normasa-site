@@ -600,7 +600,12 @@
    "norma-panel-4",
    "panel-diagram-50x100",
    "panel-diagram-55x200",
-   "panel-diagram-70x200"
+   "panel-diagram-70x200",
+   "fence-port-1",
+   "fence-port-2",
+   "fence-port-3",
+   "fence-port-4",
+   "fence-port-5"
   ],
   "variants": [
    {
@@ -1640,7 +1645,12 @@
    "fencing-real-4",
    "fencing-real-5",
    "fencing-real-6",
-   "fencing-real-7"
+   "fencing-real-7",
+   "fence-port-1",
+   "fence-port-2",
+   "fence-port-3",
+   "fence-port-4",
+   "fence-port-5"
   ],
   "variants": [
    {
